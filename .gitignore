@@ -1,0 +1,36 @@
+# Game files, things extracted or built from them, and decompiled game code: never committed, never distributed.
+# work/ holds the ROM extract, decompiles and scratch; only the research notes are kept.
+/work/*
+!/work/findings/
+/work/findings/*
+!/work/findings/*.md
+
+# Built mod data (made by tools/ from the user's own ROM extract) and old releases
+/mod/
+/dist/
+
+# Save backups
+/save_backup*/
+
+# UI sources: textures taken from the game, screenshots, renders of game models
+/custom_button/bottom_tabs/
+/custom_button/choice_bubble/
+/custom_button/reactions_tab/
+/custom_button/bottom_screen_placement_x2.png
+/custom_button/debug_tab_preview.png
+/custom_button/interact_bubble.png
+/custom_button/vpot/sell_box.png
+/custom_button/vpot/vpot_thumb*.png
+/custom_button/vpot/preview.png
+/custom_button/new button.*
+/custom_button/custom1.png
+
+__pycache__/
+*.pyc
+
+# preview renders (may show the game's own UI next to ours): kept locally, never committed
+custom_button/**/*preview*.png
+
+# made from the game by tools/build_blob.py and tools/build_cave_tex.py: copies of its code / data, never tracked
+blob/noclip_gen.S
+blob/cave_col.h

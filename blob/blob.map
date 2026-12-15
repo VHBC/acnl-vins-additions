@@ -1,0 +1,1897 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+ .bss.hf_stat   0x00000000        0xc C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+ .text.lean_busy
+                0x00000000        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .text.cvil_folder
+                0x00000000        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .text.cvil_species
+                0x00000000        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+ .text.vui_row  0x00000000        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+ .text.wear_busy
+                0x00000000        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+ .comment       0x00000000       0x56 C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+ .ARM.attributes
+                0x00000000       0x30 C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/noclip_gen.S.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/noclip_gen.S.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/noclip_gen.S.o
+ .ARM.attributes
+                0x00000000       0x1c C:/Projects/acnl-outdoor-furniture/work/blob_obj/noclip_gen.S.o
+ .text          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/start.S.o
+ .data          0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/start.S.o
+ .bss           0x00000000        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/start.S.o
+ .ARM.attributes
+                0x00000000       0x1c C:/Projects/acnl-outdoor-furniture/work/blob_obj/start.S.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+B                0x00af9000         0x00180000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/noclip_gen.S.o
+LOAD C:/Projects/acnl-outdoor-furniture/work/blob_obj/start.S.o
+LOAD c:/program files (x86)/arm gnu toolchain arm-none-eabi/12.2 mpacbti-rel1/bin/../lib/gcc/arm-none-eabi/12.2.1/arm/v5te/hard\libgcc.a
+
+.header         0x00af9000      0x54c
+ *(.header)
+ .header        0x00af9000      0x54c C:/Projects/acnl-outdoor-furniture/work/blob_obj/start.S.o
+                0x00af9000                __blob_header
+                0x00af93f0                orig_npc_branch
+                0x00af93f8                orig_npc_talkflow
+                0x00af9400                orig_npc_talk
+                0x00af9408                orig_talk_req
+                0x00af9410                orig_flowname
+                0x00af9418                orig_npc_req1
+                0x00af9420                orig_npc_req2
+                0x00af9428                orig_npc_req3
+                0x00af9430                orig_npc_req4
+                0x00af9438                orig_check_req
+                0x00af9468                orig_pick
+                0x00af9474                orig_multipick
+                0x00af9480                orig_cat_list
+                0x00af948c                orig_save_commit
+                0x00af9498                orig_save_load
+                0x00af94a4                orig_gift_src
+                0x00af94b0                orig_mail_present
+                0x00af94bc                orig_sell_price
+                0x00af94c8                orig_can_move
+                0x00af951c                orig_room_go
+                0x00af9528                orig_save_stage
+                0x00af9534                orig_kind_conv
+                0x00af9540                orig_wall_back
+
+.text           0x00af954c      0xeb8
+ *(.text .text.*)
+ .text.letter_tick
+                0x00af954c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af954c                letter_tick
+ .text.ai_bridge
+                0x00af9550        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9550                ai_bridge
+ .text.r_held   0x00af9554        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9554                r_held
+ .text.ai_approach_pick
+                0x00af9558        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9558                ai_approach_pick
+ .text.ai_letter_now
+                0x00af955c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af955c                ai_letter_now
+ .text.ai_emote_tick
+                0x00af9560        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9560                ai_emote_tick
+ .text.ai_approach_begin
+                0x00af9564        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9564                ai_approach_begin
+ .text.ai_approach_end
+                0x00af9568        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9568                ai_approach_end
+ .text.ai_chat_drop
+                0x00af956c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af956c                ai_chat_drop
+ .text.ai_talkflow
+                0x00af9570        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9570                ai_talkflow
+ .text.ai_branch
+                0x00af9574        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9574                ai_branch
+ .text.c_flow_event
+                0x00af9578        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af9578                c_flow_event
+ .text.c_win_color
+                0x00af957c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00af957c                c_win_color
+ .text.add_file
+                0x00af9580        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af9580                add_file
+ .text.canim_init
+                0x00af9584        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af9584                canim_init
+ .text.canim_name
+                0x00af9588        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af9588                canim_name
+ .text.canim_find
+                0x00af958c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af958c                canim_find
+ .text.canim_frames
+                0x00af9590        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af9590                canim_frames
+ .text.canim_start
+                0x00af9594        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af9594                canim_start
+ .text.canim_aim
+                0x00af9598        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af9598                canim_aim
+ .text.canim_unaim
+                0x00af959c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af959c                canim_unaim
+ .text.canim_play
+                0x00af95a0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af95a0                canim_play
+ .text.canim_tick
+                0x00af95a4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00af95a4                canim_tick
+ .text.c_balloon_list
+                0x00af95a8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+                0x00af95a8                c_balloon_list
+ .text.balloon_summon
+                0x00af95ac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/balloon.c.o
+                0x00af95ac                balloon_summon
+ .text.buy_save
+                0x00af95b0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+                0x00af95b0                buy_save
+ .text.buy_load
+                0x00af95b4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+                0x00af95b4                buy_load
+ .text.buy_is   0x00af95b8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+                0x00af95b8                buy_is
+ .text.buy_tick
+                0x00af95bc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+                0x00af95bc                buy_tick
+ .text.buy_branch
+                0x00af95c0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/buy.c.o
+                0x00af95c0                buy_branch
+ .text.cave_load
+                0x00af95c4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95c4                cave_load
+ .text.cave_save
+                0x00af95c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95c8                cave_save
+ .text.cave_stage
+                0x00af95cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95cc                cave_stage
+ .text.cave_request
+                0x00af95d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95d0                cave_request
+ .text.cave_from_fall
+                0x00af95d4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95d4                cave_from_fall
+ .text.cave_music_pct
+                0x00af95d8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95d8                cave_music_pct
+ .text.cave_music_step
+                0x00af95dc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95dc                cave_music_step
+ .text.cave_audition
+                0x00af95e0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95e0                cave_audition
+ .text.cave_tick
+                0x00af95e4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95e4                cave_tick
+ .text.c_cave_switch
+                0x00af95e8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95e8                c_cave_switch
+ .text.c_room_go
+                0x00af95ec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00af95ec                c_room_go
+ .text.c_dsn_setup
+                0x00af95f0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af95f0                c_dsn_setup
+ .text.c_dsn_build
+                0x00af95f4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af95f4                c_dsn_build
+ .text.c_dsn_decide
+                0x00af95f8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af95f8                c_dsn_decide
+ .text.c_dsn_grid
+                0x00af95fc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af95fc                c_dsn_grid
+ .text.c_dsn_tick
+                0x00af9600        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af9600                c_dsn_tick
+ .text.c_able_data
+                0x00af9604        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af9604                c_able_data
+ .text.c_able_data_w
+                0x00af9608        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af9608                c_able_data_w
+ .text.design_qr
+                0x00af960c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af960c                design_qr
+ .text.design_tick
+                0x00af9610        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af9610                design_tick
+ .text.design_busy
+                0x00af9614        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af9614                design_busy
+ .text.dsn_save
+                0x00af9618        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af9618                dsn_save
+ .text.dsn_load
+                0x00af961c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00af961c                dsn_load
+ .text.opt_edit
+                0x00af9620        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9620                opt_edit
+ .text.opt_styles
+                0x00af9624        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9624                opt_styles
+ .text.opt_styles2
+                0x00af9628        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9628                opt_styles2
+ .text.opt_shape
+                0x00af962c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af962c                opt_shape
+ .text.opt_dress
+                0x00af9630        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9630                opt_dress
+ .text.opt_shirt
+                0x00af9634        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9634                opt_shirt
+ .text.opt_hat  0x00af9638        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9638                opt_hat
+ .text.style_0  0x00af963c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af963c                style_0
+ .text.style_1  0x00af9640        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9640                style_1
+ .text.style_2  0x00af9644        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9644                style_2
+ .text.style_3  0x00af9648        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9648                style_3
+ .text.style_4  0x00af964c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af964c                style_4
+ .text.style_5  0x00af9650        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9650                style_5
+ .text.shape_0  0x00af9654        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9654                shape_0
+ .text.shape_1  0x00af9658        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9658                shape_1
+ .text.shape_2  0x00af965c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af965c                shape_2
+ .text.shape_3  0x00af9660        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9660                shape_3
+ .text.shape_4  0x00af9664        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9664                shape_4
+ .text.shape_5  0x00af9668        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9668                shape_5
+ .text.shape_6  0x00af966c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af966c                shape_6
+ .text.shape_7  0x00af9670        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9670                shape_7
+ .text.shape_8  0x00af9674        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9674                shape_8
+ .text.shape_9  0x00af9678        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9678                shape_9
+ .text.tex_fill
+                0x00af967c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af967c                tex_fill
+ .text.dpage_go
+                0x00af9680        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9680                dpage_go
+ .text.dpage_stage
+                0x00af9684        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9684                dpage_stage
+ .text.dpage_save
+                0x00af9688        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9688                dpage_save
+ .text.dpage_load
+                0x00af968c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af968c                dpage_load
+ .text.dpage_tick
+                0x00af9690        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9690                dpage_tick
+ .text.c_tile_tex
+                0x00af9694        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9694                c_tile_tex
+ .text.c_tile_owner
+                0x00af9698        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af9698                c_tile_owner
+ .text.c_place_design
+                0x00af969c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af969c                c_place_design
+ .text.c_design_rec
+                0x00af96a0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96a0                c_design_rec
+ .text.c_worn_rec
+                0x00af96a4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96a4                c_worn_rec
+ .text.c_local_design
+                0x00af96a8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96a8                c_local_design
+ .text.c_dsn_refresh
+                0x00af96ac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96ac                c_dsn_refresh
+ .text.c_dsn_tiles
+                0x00af96b0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96b0                c_dsn_tiles
+ .text.c_icon_tex
+                0x00af96b4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96b4                c_icon_tex
+ .text.dpage_label
+                0x00af96b8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96b8                dpage_label
+ .text.dpage_icons
+                0x00af96bc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96bc                dpage_icons
+ .text.c_edit_open
+                0x00af96c0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96c0                c_edit_open
+ .text.c_edit_model
+                0x00af96c4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96c4                c_edit_model
+ .text.c_edit_turn
+                0x00af96c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96c8                c_edit_turn
+ .text.c_edit_back
+                0x00af96cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96cc                c_edit_back
+ .text.c_module_note
+                0x00af96d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96d0                c_module_note
+ .text.c_room_modules
+                0x00af96d4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96d4                c_room_modules
+ .text.qr_room  0x00af96d8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96d8                qr_room
+ .text.c_canvas_write
+                0x00af96dc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96dc                c_canvas_write
+ .text.c_canvas_read
+                0x00af96e0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96e0                c_canvas_read
+ .text.c_canvas_load
+                0x00af96e4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96e4                c_canvas_load
+ .text.c_canvas_get
+                0x00af96e8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96e8                c_canvas_get
+ .text.c_pal_build
+                0x00af96ec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96ec                c_pal_build
+ .text.c_pal_back
+                0x00af96f0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96f0                c_pal_back
+ .text.c_tile_flags
+                0x00af96f4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96f4                c_tile_flags
+ .text.c_tile_fade
+                0x00af96f8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00af96f8                c_tile_fade
+ .text.fish_mark_name
+                0x00af96fc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00af96fc                fish_mark_name
+ .text.fish_mark_step
+                0x00af9700        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00af9700                fish_mark_step
+ .text.c_rod_a  0x00af9704        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00af9704                c_rod_a
+ .text.c_cast_target
+                0x00af9708        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00af9708                c_cast_target
+ .text.fish_stick
+                0x00af970c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00af970c                fish_stick
+ .text.fish_tick
+                0x00af9710        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00af9710                fish_tick
+ .text.fp_dir   0x00af9714        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+                0x00af9714                fp_dir
+ .text.c_cam_view
+                0x00af9718        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+                0x00af9718                c_cam_view
+ .text.c_stick  0x00af971c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+                0x00af971c                c_stick
+ .text.fr_vil   0x00af9720        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00af9720                fr_vil
+ .text.fr_get   0x00af9724        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00af9724                fr_get
+ .text.fr_set   0x00af9728        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00af9728                fr_set
+ .text.vil_name
+                0x00af972c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00af972c                vil_name
+ .text.vil_name_id
+                0x00af9730        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00af9730                vil_name_id
+ .text.c_gettext
+                0x00af9734        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00af9734                c_gettext
+ .text.c_gfx_alloc
+                0x00af9738        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+                0x00af9738                c_gfx_alloc
+ .text.c_gfx_free
+                0x00af973c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+                0x00af973c                c_gfx_free
+ .text.hfps_cam_note
+                0x00af9740        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9740                hfps_cam_note
+ .text.hfps_cam_none
+                0x00af9744        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9744                hfps_cam_none
+ .text.c_mesh_node
+                0x00af9748        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9748                c_mesh_node
+ .text.c_rec_before
+                0x00af974c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af974c                c_rec_before
+ .text.c_rec_after
+                0x00af9750        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9750                c_rec_after
+ .text.c_lyt_added
+                0x00af9754        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9754                c_lyt_added
+ .text.c_show_step
+                0x00af9758        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9758                c_show_step
+ .text.c_frame_exec
+                0x00af975c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af975c                c_frame_exec
+ .text.c_frame_sys
+                0x00af9760        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00af9760                c_frame_sys
+ .text.jfind    0x00af9764        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9764                jfind
+ .text.jint     0x00af9768        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9768                jint
+ .text.jbool    0x00af976c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af976c                jbool
+ .text.jstr16   0x00af9770        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9770                jstr16
+ .text.jis      0x00af9774        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9774                jis
+ .text.jstrip   0x00af9778        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9778                jstrip
+ .text.streq    0x00af977c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af977c                streq
+ .text.name_index
+                0x00af9780        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9780                name_index
+ .text.jlist    0x00af9784        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9784                jlist
+ .text.month_day
+                0x00af9788        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9788                month_day
+ .text.rom_list
+                0x00af978c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af978c                rom_list
+ .text.rom_read
+                0x00af9790        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9790                rom_read
+ .text.rom_free
+                0x00af9794        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9794                rom_free
+ .text.items_init
+                0x00af9798        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af9798                items_init
+ .text.custom_item_of
+                0x00af979c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af979c                custom_item_of
+ .text.custom_id_at
+                0x00af97a0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97a0                custom_id_at
+ .text.c_item_rec
+                0x00af97a4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97a4                c_item_rec
+ .text.c_indoor_rec
+                0x00af97a8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97a8                c_indoor_rec
+ .text.c_item_name
+                0x00af97ac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97ac                c_item_name
+ .text.custom_name
+                0x00af97b0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97b0                custom_name
+ .text.c_bit_set
+                0x00af97b4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97b4                c_bit_set
+ .text.c_bit_clear
+                0x00af97b8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97b8                c_bit_clear
+ .text.c_bit_get
+                0x00af97bc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97bc                c_bit_get
+ .text.c_bit_got
+                0x00af97c0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97c0                c_bit_got
+ .text.town_key
+                0x00af97c4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97c4                town_key
+ .text.c_save_commit
+                0x00af97c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97c8                c_save_commit
+ .text.c_save_done
+                0x00af97cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97cc                c_save_done
+ .text.c_save_load
+                0x00af97d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97d0                c_save_load
+ .text.c_kind_conv
+                0x00af97d4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97d4                c_kind_conv
+ .text.c_wall_back
+                0x00af97d8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97d8                c_wall_back
+ .text.c_cat_list
+                0x00af97dc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97dc                c_cat_list
+ .text.c_item_sort
+                0x00af97e0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97e0                c_item_sort
+ .text.c_gift_src
+                0x00af97e4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97e4                c_gift_src
+ .text.c_mail_present
+                0x00af97e8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97e8                c_mail_present
+ .text.c_sell_price
+                0x00af97ec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97ec                c_sell_price
+ .text.c_item_pick
+                0x00af97f0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97f0                c_item_pick
+ .text.c_item_multipick
+                0x00af97f4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00af97f4                c_item_multipick
+ .text.mode_active_kiss
+                0x00af97f8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af97f8                mode_active_kiss
+ .text.partner_villager
+                0x00af97fc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af97fc                partner_villager
+ .text.friendship_of
+                0x00af9800        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9800                friendship_of
+ .text.kiss_allowed_for
+                0x00af9804        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9804                kiss_allowed_for
+ .text.ov_brain
+                0x00af9808        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9808                ov_brain
+ .text.hold_arm
+                0x00af980c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af980c                hold_arm
+ .text.hold_tick
+                0x00af9810        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9810                hold_tick
+ .text.hold_release
+                0x00af9814        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9814                hold_release
+ .text.hold_handoff
+                0x00af9818        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9818                hold_handoff
+ .text.kiss_ghost
+                0x00af981c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af981c                kiss_ghost
+ .text.kiss_begin
+                0x00af9820        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9820                kiss_begin
+ .text.kiss_active
+                0x00af9824        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9824                kiss_active
+ .text.c_talk_req
+                0x00af9828        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9828                c_talk_req
+ .text.c_check_req
+                0x00af982c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af982c                c_check_req
+ .text.c_npc_talk
+                0x00af9830        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9830                c_npc_talk
+ .text.kiss_reset
+                0x00af9834        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9834                kiss_reset
+ .text.kiss_tick
+                0x00af9838        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9838                kiss_tick
+ .text.bubble_tint
+                0x00af983c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af983c                bubble_tint
+ .text.hangout_hour_ok
+                0x00af9840        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9840                hangout_hour_ok
+ .text.hangout_check
+                0x00af9844        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9844                hangout_check
+ .text.hangout_set
+                0x00af9848        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9848                hangout_set
+ .text.hangout_talk
+                0x00af984c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af984c                hangout_talk
+ .text.c_npc_talkflow
+                0x00af9850        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9850                c_npc_talkflow
+ .text.c_npc_branch
+                0x00af9854        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9854                c_npc_branch
+ .text.c_flowname
+                0x00af9858        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9858                c_flowname
+ .text.c_npc_req1
+                0x00af985c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af985c                c_npc_req1
+ .text.c_npc_req2
+                0x00af9860        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9860                c_npc_req2
+ .text.c_npc_req3
+                0x00af9864        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9864                c_npc_req3
+ .text.c_npc_req4
+                0x00af9868        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9868                c_npc_req4
+ .text.c_talk_start
+                0x00af986c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af986c                c_talk_start
+ .text.talk_button_tick
+                0x00af9870        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9870                talk_button_tick
+ .text.lean_start
+                0x00af9874        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9874                lean_start
+ .text.lean_tick
+                0x00af9878        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9878                lean_tick
+ .text.sit_stick
+                0x00af987c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af987c                sit_stick
+ .text.sit_hold
+                0x00af9880        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9880                sit_hold
+ .text.approach_reset
+                0x00af9884        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9884                approach_reset
+ .text.approach_force
+                0x00af9888        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af9888                approach_force
+ .text.approach_tick
+                0x00af988c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00af988c                approach_tick
+ .text.village  0x00af9890        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af9890                village
+ .text.l1_pack  0x00af9894        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af9894                l1_pack
+ .text.c_save_stage
+                0x00af9898        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af9898                c_save_stage
+ .text.l1_forget
+                0x00af989c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af989c                l1_forget
+ .text.l1_link  0x00af98a0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98a0                l1_link
+ .text.l1_orphan
+                0x00af98a4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98a4                l1_orphan
+ .text.l1_reset
+                0x00af98a8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98a8                l1_reset
+ .text.c_l1_get
+                0x00af98ac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98ac                c_l1_get
+ .text.c_l1_set
+                0x00af98b0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98b0                c_l1_set
+ .text.c_l1_clr
+                0x00af98b4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98b4                c_l1_clr
+ .text.c_place_gate
+                0x00af98b8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98b8                c_place_gate
+ .text.c_place_spawn
+                0x00af98bc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98bc                c_place_spawn
+ .text.c_yaw    0x00af98c0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98c0                c_yaw
+ .text.c_pick   0x00af98c4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98c4                c_pick
+ .text.c_onoff  0x00af98c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98c8                c_onoff
+ .text.gyroid_tick
+                0x00af98cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98cc                gyroid_tick
+ .text.c_chest_event
+                0x00af98d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98d0                c_chest_event
+ .text.bottom_down
+                0x00af98d4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98d4                bottom_down
+ .text.bottom_up
+                0x00af98d8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98d8                bottom_up
+ .text.wardrobe_tick
+                0x00af98dc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00af98dc                wardrobe_tick
+ .text.looks_step
+                0x00af98e0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98e0                looks_step
+ .text.looks_busy
+                0x00af98e4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98e4                looks_busy
+ .text.looks_reload
+                0x00af98e8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98e8                looks_reload
+ .text.c_bgm_update
+                0x00af98ec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98ec                c_bgm_update
+ .text.konami_tick
+                0x00af98f0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98f0                konami_tick
+ .text.c_tab5_shown
+                0x00af98f4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98f4                c_tab5_shown
+ .text.looks_set
+                0x00af98f8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98f8                looks_set
+ .text.paint_event
+                0x00af98fc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af98fc                paint_event
+ .text.speed_set
+                0x00af9900        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00af9900                speed_set
+ .text.main_count
+                0x00af9904        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9904                main_count
+ .text.main_label
+                0x00af9908        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9908                main_label
+ .text.main_choose
+                0x00af990c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af990c                main_choose
+ .text.waterfall_count
+                0x00af9910        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9910                waterfall_count
+ .text.waterfall_label
+                0x00af9914        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9914                waterfall_label
+ .text.waterfall_choose
+                0x00af9918        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9918                waterfall_choose
+ .text.sounds_count
+                0x00af991c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af991c                sounds_count
+ .text.sounds_label
+                0x00af9920        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9920                sounds_label
+ .text.sounds_choose
+                0x00af9924        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9924                sounds_choose
+ .text.cavesnd_count
+                0x00af9928        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9928                cavesnd_count
+ .text.cavesnd_label
+                0x00af992c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af992c                cavesnd_label
+ .text.cavesnd_choose
+                0x00af9930        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9930                cavesnd_choose
+ .text.bells_count
+                0x00af9934        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9934                bells_count
+ .text.bells_label
+                0x00af9938        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9938                bells_label
+ .text.bells_choose
+                0x00af993c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af993c                bells_choose
+ .text.boxes_count
+                0x00af9940        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9940                boxes_count
+ .text.boxes_label
+                0x00af9944        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9944                boxes_label
+ .text.boxes_choose
+                0x00af9948        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9948                boxes_choose
+ .text.looks_count
+                0x00af994c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af994c                looks_count
+ .text.looks_label
+                0x00af9950        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9950                looks_label
+ .text.looks_choose
+                0x00af9954        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9954                looks_choose
+ .text.looks_leave
+                0x00af9958        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9958                looks_leave
+ .text.step_count
+                0x00af995c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af995c                step_count
+ .text.step_label
+                0x00af9960        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9960                step_label
+ .text.step_title
+                0x00af9964        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9964                step_title
+ .text.step_choose
+                0x00af9968        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9968                step_choose
+ .text.skin_count
+                0x00af996c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af996c                skin_count
+ .text.skin_label
+                0x00af9970        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9970                skin_label
+ .text.skin_choose
+                0x00af9974        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9974                skin_choose
+ .text.speed_count
+                0x00af9978        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9978                speed_count
+ .text.speed_label
+                0x00af997c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af997c                speed_label
+ .text.speed_choose
+                0x00af9980        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9980                speed_choose
+ .text.toggles_count
+                0x00af9984        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9984                toggles_count
+ .text.toggles_label
+                0x00af9988        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9988                toggles_label
+ .text.toggles_value
+                0x00af998c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af998c                toggles_value
+ .text.toggles_choose
+                0x00af9990        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9990                toggles_choose
+ .text.toggles_adjust
+                0x00af9994        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9994                toggles_adjust
+ .text.residents
+                0x00af9998        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9998                residents
+ .text.friends_label
+                0x00af999c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af999c                friends_label
+ .text.friends_value
+                0x00af99a0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99a0                friends_value
+ .text.friends_choose
+                0x00af99a4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99a4                friends_choose
+ .text.one_title
+                0x00af99a8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99a8                one_title
+ .text.one_count
+                0x00af99ac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99ac                one_count
+ .text.levels_label
+                0x00af99b0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99b0                levels_label
+ .text.one_choose
+                0x00af99b4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99b4                one_choose
+ .text.chat_count
+                0x00af99b8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99b8                chat_count
+ .text.chat_label
+                0x00af99bc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99bc                chat_label
+ .text.chat_choose
+                0x00af99c0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99c0                chat_choose
+ .text.letter_choose
+                0x00af99c4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99c4                letter_choose
+ .text.custom_count
+                0x00af99c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99c8                custom_count
+ .text.custom_label
+                0x00af99cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99cc                custom_label
+ .text.custom_choose
+                0x00af99d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99d0                custom_choose
+ .text.anims_count
+                0x00af99d4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99d4                anims_count
+ .text.anims_label
+                0x00af99d8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99d8                anims_label
+ .text.anims_title
+                0x00af99dc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99dc                anims_title
+ .text.anims_choose
+                0x00af99e0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99e0                anims_choose
+ .text.vils_count
+                0x00af99e4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99e4                vils_count
+ .text.vils_label
+                0x00af99e8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99e8                vils_label
+ .text.vils_title
+                0x00af99ec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99ec                vils_title
+ .text.vils_choose
+                0x00af99f0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99f0                vils_choose
+ .text.who_count_
+                0x00af99f4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99f4                who_count_
+ .text.who_label
+                0x00af99f8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99f8                who_label
+ .text.who_title
+                0x00af99fc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af99fc                who_title
+ .text.who_choose
+                0x00af9a00        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a00                who_choose
+ .text.res_count
+                0x00af9a04        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a04                res_count
+ .text.res_label
+                0x00af9a08        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a08                res_label
+ .text.res_value
+                0x00af9a0c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a0c                res_value
+ .text.res_choose
+                0x00af9a10        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a10                res_choose
+ .text.rone_count
+                0x00af9a14        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a14                rone_count
+ .text.rone_label
+                0x00af9a18        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a18                rone_label
+ .text.rone_title
+                0x00af9a1c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a1c                rone_title
+ .text.rone_choose
+                0x00af9a20        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a20                rone_choose
+ .text.rbye_count
+                0x00af9a24        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a24                rbye_count
+ .text.rbye_label
+                0x00af9a28        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a28                rbye_label
+ .text.rbye_choose
+                0x00af9a2c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a2c                rbye_choose
+ .text.radd_count
+                0x00af9a30        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a30                radd_count
+ .text.radd_label
+                0x00af9a34        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a34                radd_label
+ .text.radd_value
+                0x00af9a38        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a38                radd_value
+ .text.radd_choose
+                0x00af9a3c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a3c                radd_choose
+ .text.utv_count
+                0x00af9a40        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a40                utv_count
+ .text.utv_label
+                0x00af9a44        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a44                utv_label
+ .text.utv_value
+                0x00af9a48        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a48                utv_value
+ .text.utv_adjust
+                0x00af9a4c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a4c                utv_adjust
+ .text.utv_enabled
+                0x00af9a50        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a50                utv_enabled
+ .text.utv_choose
+                0x00af9a54        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a54                utv_choose
+ .text.utl_count
+                0x00af9a58        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a58                utl_count
+ .text.utl_label
+                0x00af9a5c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a5c                utl_label
+ .text.utl_value
+                0x00af9a60        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a60                utl_value
+ .text.utl_choose
+                0x00af9a64        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a64                utl_choose
+ .text.utp_count
+                0x00af9a68        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a68                utp_count
+ .text.utp_label
+                0x00af9a6c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a6c                utp_label
+ .text.utp_choose
+                0x00af9a70        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a70                utp_choose
+ .text.utd_count
+                0x00af9a74        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a74                utd_count
+ .text.utd_label
+                0x00af9a78        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a78                utd_label
+ .text.utd_choose
+                0x00af9a7c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a7c                utd_choose
+ .text.ut_none  0x00af9a80        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a80                ut_none
+ .text.where_count
+                0x00af9a84        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a84                where_count
+ .text.where_label
+                0x00af9a88        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a88                where_label
+ .text.where_choose
+                0x00af9a8c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a8c                where_choose
+ .text.blob_init
+                0x00af9a90        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a90                blob_init
+ .text.hook_tan
+                0x00af9a94        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a94                hook_tan
+ .text.hook_move
+                0x00af9a98        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a98                hook_move
+ .text.hook_choice
+                0x00af9a9c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9a9c                hook_choice
+ .text.c_tab_req
+                0x00af9aa0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9aa0                c_tab_req
+ .text.c_cat_destroy
+                0x00af9aa4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9aa4                c_cat_destroy
+ .text.c_cat_order
+                0x00af9aa8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9aa8                c_cat_order
+ .text.c_grid_pages
+                0x00af9aac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9aac                c_grid_pages
+ .text.c_grid_get
+                0x00af9ab0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9ab0                c_grid_get
+ .text.gift_pick
+                0x00af9ab4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9ab4                gift_pick
+ .text.hang_start
+                0x00af9ab8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9ab8                hang_start
+ .text.wear_tab_open
+                0x00af9abc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9abc                wear_tab_open
+ .text.sell_tab_open
+                0x00af9ac0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9ac0                sell_tab_open
+ .text.c_tab_pressed
+                0x00af9ac4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9ac4                c_tab_pressed
+ .text.hook_player_exec
+                0x00af9ac8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00af9ac8                hook_player_exec
+ .text.ftr_on_map
+                0x00af9acc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9acc                ftr_on_map
+ .text.place_mode_fresh
+                0x00af9ad0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9ad0                place_mode_fresh
+ .text.c_map_set
+                0x00af9ad4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9ad4                c_map_set
+ .text.sell_spawn
+                0x00af9ad8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9ad8                sell_spawn
+ .text.sell_remove
+                0x00af9adc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9adc                sell_remove
+ .text.c_ftr_frame
+                0x00af9ae0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9ae0                c_ftr_frame
+ .text.c_can_move
+                0x00af9ae4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/outdoor.c.o
+                0x00af9ae4                c_can_move
+ .text.pot_filter
+                0x00af9ae8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00af9ae8                pot_filter
+ .text.pv_view  0x00af9aec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00af9aec                pv_view
+ .text.c_pot_event
+                0x00af9af0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00af9af0                c_pot_event
+ .text.sell_is  0x00af9af4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9af4                sell_is
+ .text.sell_filter
+                0x00af9af8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9af8                sell_filter
+ .text.sell_ok  0x00af9afc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9afc                sell_ok
+ .text.sell_begin
+                0x00af9b00        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9b00                sell_begin
+ .text.sell_request
+                0x00af9b04        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9b04                sell_request
+ .text.sell_tick
+                0x00af9b08        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9b08                sell_tick
+ .text.sell_save
+                0x00af9b0c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9b0c                sell_save
+ .text.sell_load
+                0x00af9b10        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9b10                sell_load
+ .text.sell_reese
+                0x00af9b14        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00af9b14                sell_reese
+ .text.stones_load
+                0x00af9b18        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b18                stones_load
+ .text.stones_save
+                0x00af9b1c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b1c                stones_save
+ .text.stone_item
+                0x00af9b20        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b20                stone_item
+ .text.stones_stick
+                0x00af9b24        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b24                stones_stick
+ .text.stones_arriving
+                0x00af9b28        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b28                stones_arriving
+ .text.stones_hold
+                0x00af9b2c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b2c                stones_hold
+ .text.stones_busy
+                0x00af9b30        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b30                stones_busy
+ .text.stones_unlock
+                0x00af9b34        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b34                stones_unlock
+ .text.stones_lock
+                0x00af9b38        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b38                stones_lock
+ .text.stones_progress
+                0x00af9b3c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b3c                stones_progress
+ .text.stones_tick
+                0x00af9b40        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b40                stones_tick
+ .text.stones_frame
+                0x00af9b44        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/stones.c.o
+                0x00af9b44                stones_frame
+ .text.und_tile
+                0x00af9b48        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b48                und_tile
+ .text.c_drop_empty
+                0x00af9b4c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b4c                c_drop_empty
+ .text.c_ftr_empty
+                0x00af9b50        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b50                c_ftr_empty
+ .text.c_event_empty
+                0x00af9b54        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b54                c_event_empty
+ .text.und_keep
+                0x00af9b58        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b58                und_keep
+ .text.c_tile_set
+                0x00af9b5c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b5c                c_tile_set
+ .text.und_frame
+                0x00af9b60        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b60                und_frame
+ .text.c_tile_build
+                0x00af9b64        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/under.c.o
+                0x00af9b64                c_tile_build
+ .text.has_file
+                0x00af9b68        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b68                has_file
+ .text.load_vil
+                0x00af9b6c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b6c                load_vil
+ .text.cvil_init
+                0x00af9b70        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b70                cvil_init
+ .text.cvil_save
+                0x00af9b74        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b74                cvil_save
+ .text.cvil_load
+                0x00af9b78        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b78                cvil_load
+ .text.cvil_name_of_id
+                0x00af9b7c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b7c                cvil_name_of_id
+ .text.c_npc_text
+                0x00af9b80        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b80                c_npc_text
+ .text.c_npc_model
+                0x00af9b84        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b84                c_npc_model
+ .text.c_room_template
+                0x00af9b88        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b88                c_room_template
+ .text.c_movein
+                0x00af9b8c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b8c                c_movein
+ .text.c_movein_planned
+                0x00af9b90        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b90                c_movein_planned
+ .text.c_camper_movein
+                0x00af9b94        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b94                c_camper_movein
+ .text.c_camper
+                0x00af9b98        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b98                c_camper
+ .text.cvil_name
+                0x00af9b9c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9b9c                cvil_name
+ .text.cvil_status
+                0x00af9ba0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9ba0                cvil_status
+ .text.cvil_camp
+                0x00af9ba4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9ba4                cvil_camp
+ .text.cvil_plan
+                0x00af9ba8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9ba8                cvil_plan
+ .text.cvil_town_full
+                0x00af9bac        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bac                cvil_town_full
+ .text.cvil_replace
+                0x00af9bb0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bb0                cvil_replace
+ .text.res_id   0x00af9bb4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bb4                res_id
+ .text.res_home
+                0x00af9bb8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bb8                res_home
+ .text.res_move_house
+                0x00af9bbc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bbc                res_move_house
+ .text.res_add  0x00af9bc0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bc0                res_add
+ .text.res_add_custom
+                0x00af9bc4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bc4                res_add_custom
+ .text.res_remove
+                0x00af9bc8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bc8                res_remove
+ .text.res_where
+                0x00af9bcc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bcc                res_where
+ .text.res_candidates
+                0x00af9bd0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bd0                res_candidates
+ .text.res_species
+                0x00af9bd4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00af9bd4                res_species
+ .text.vui_put  0x00af9bd8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bd8                vui_put
+ .text.vui_cat  0x00af9bdc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bdc                vui_cat
+ .text.vui_cat_n
+                0x00af9be0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9be0                vui_cat_n
+ .text.pot_ui_stop
+                0x00af9be4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9be4                pot_ui_stop
+ .text.pot_ui_start
+                0x00af9be8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9be8                pot_ui_start
+ .text.sell_ui_start
+                0x00af9bec        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bec                sell_ui_start
+ .text.pot_ui_show
+                0x00af9bf0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bf0                pot_ui_show
+ .text.pot_ui_pane
+                0x00af9bf4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bf4                pot_ui_pane
+ .text.pot_ui_text
+                0x00af9bf8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bf8                pot_ui_text
+ .text.pot_ui_say
+                0x00af9bfc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9bfc                pot_ui_say
+ .text.pot_ui_move
+                0x00af9c00        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c00                pot_ui_move
+ .text.vui_keys
+                0x00af9c04        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c04                vui_keys
+ .text.c_bg_create
+                0x00af9c08        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c08                c_bg_create
+ .text.c_bg_exec
+                0x00af9c0c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c0c                c_bg_exec
+ .text.c_bg_draw
+                0x00af9c10        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c10                c_bg_draw
+ .text.c_bg_stop
+                0x00af9c14        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c14                c_bg_stop
+ .text.c_bg_dtor
+                0x00af9c18        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c18                c_bg_dtor
+ .text.c_bg_ddtor
+                0x00af9c1c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c1c                c_bg_ddtor
+ .text.vui_ready
+                0x00af9c20        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c20                vui_ready
+ .text.vui_open_page
+                0x00af9c24        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c24                vui_open_page
+ .text.vui_push
+                0x00af9c28        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c28                vui_push
+ .text.vui_status
+                0x00af9c2c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c2c                vui_status
+ .text.vui_is_open
+                0x00af9c30        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/vui.c.o
+                0x00af9c30                vui_is_open
+ .text.wear_filter
+                0x00af9c34        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+                0x00af9c34                wear_filter
+ .text.wear_has_tops
+                0x00af9c38        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+                0x00af9c38                wear_has_tops
+ .text.wear_begin
+                0x00af9c3c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+                0x00af9c3c                wear_begin
+ .text.wear_request
+                0x00af9c40        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+                0x00af9c40                wear_request
+ .text.wear_tick
+                0x00af9c44        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+                0x00af9c44                wear_tick
+ .text.wear_reset
+                0x00af9c48        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/wear.c.o
+                0x00af9c48                wear_reset
+ .text.noclip   0x00af9c4c      0x7b8 C:/Projects/acnl-outdoor-furniture/work/blob_obj/noclip_gen.S.o
+                0x00af9c4c                move_noclip
+
+.glue_7         0x00afa404        0x0
+ .glue_7        0x00afa404        0x0 linker stubs
+
+.glue_7t        0x00afa404        0x0
+ .glue_7t       0x00afa404        0x0 linker stubs
+
+.vfp11_veneer   0x00afa404        0x0
+ .vfp11_veneer  0x00afa404        0x0 linker stubs
+
+.v4_bx          0x00afa404        0x0
+ .v4_bx         0x00afa404        0x0 linker stubs
+
+.iplt           0x00afa404        0x0
+ .iplt          0x00afa404        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+
+.rodata         0x00afa404      0x714
+ *(.rodata .rodata.*)
+ .rodata.ut_tabs
+                0x00afa404        0xc C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .rodata.str1.1
+                0x00afa410      0x205 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ *fill*         0x00afa615        0x3 
+ .rodata.PG_UT_PAGES
+                0x00afa618       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .rodata.PG_UT_DEEP
+                0x00afa644       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa644                PG_UT_DEEP
+ .rodata.PG_UT_LIST
+                0x00afa670       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .rodata.PG_UT_VALUES
+                0x00afa69c       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+ .rodata.PG_RES_BYE
+                0x00afa6c8       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa6c8                PG_RES_BYE
+ .rodata.PG_RES_ADD
+                0x00afa6f4       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa6f4                PG_RES_ADD
+ .rodata.PG_RES_ONE
+                0x00afa720       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa720                PG_RES_ONE
+ .rodata.PG_WHO
+                0x00afa74c       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa74c                PG_WHO
+ .rodata.PG_VILS
+                0x00afa778       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa778                PG_VILS
+ .rodata.PG_ANIMS
+                0x00afa7a4       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa7a4                PG_ANIMS
+ .rodata.PG_LETTER
+                0x00afa7d0       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa7d0                PG_LETTER
+ .rodata.PG_FRIEND_ONE
+                0x00afa7fc       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa7fc                PG_FRIEND_ONE
+ .rodata.PG_SKIN
+                0x00afa828       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa828                PG_SKIN
+ .rodata.PG_LOOK_STEP
+                0x00afa854       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa854                PG_LOOK_STEP
+ .rodata.PG_CHAT
+                0x00afa880       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa880                PG_CHAT
+ .rodata.PG_WATERFALL
+                0x00afa8ac       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa8ac                PG_WATERFALL
+ .rodata.PG_CAVESND
+                0x00afa8d8       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa8d8                PG_CAVESND
+ .rodata.PG_SOUNDS
+                0x00afa904       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa904                PG_SOUNDS
+ .rodata.PG_BOXES
+                0x00afa930       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa930                PG_BOXES
+ .rodata.PG_UITEST
+                0x00afa95c       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa95c                PG_UITEST
+ .rodata.PG_CUSTOM
+                0x00afa988       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa988                PG_CUSTOM
+ .rodata.PG_RES
+                0x00afa9b4       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa9b4                PG_RES
+ .rodata.PG_FRIENDS
+                0x00afa9e0       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afa9e0                PG_FRIENDS
+ .rodata.PG_TOGGLES
+                0x00afaa0c       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afaa0c                PG_TOGGLES
+ .rodata.PG_SPEED
+                0x00afaa38       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afaa38                PG_SPEED
+ .rodata.PG_LOOKS
+                0x00afaa64       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afaa64                PG_LOOKS
+ .rodata.PG_BELLS
+                0x00afaa90       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afaa90                PG_BELLS
+ .rodata.PG_WHERE
+                0x00afaabc       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afaabc                PG_WHERE
+ .rodata.PG_MAIN
+                0x00afaae8       0x2c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00afaae8                PG_MAIN
+ .rodata.vins_native_only
+                0x00afab14        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/native_only.c.o
+                0x00afab14                vins_native_only
+
+.rel.dyn        0x00afab18        0x0
+ .rel.iplt      0x00afab18        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+
+.data           0x00bf9000      0x160
+ *(.data .data.*)
+ .data.cave_roar_id
+                0x00bf9000        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/cave.c.o
+                0x00bf9000                cave_roar_id
+ .data.dsn_bg_kind
+                0x00bf9004        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00bf9004                dsn_bg_kind
+ .data.dopt_table
+                0x00bf9008       0xf8 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00bf9008                dopt_table
+ .data.style_strength
+                0x00bf9100        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00bf9100                style_strength
+ .data.fish_mark_n
+                0x00bf9104        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00bf9104                fish_mark_n
+ .data.fish_aim_on
+                0x00bf9108        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fish.c.o
+                0x00bf9108                fish_aim_on
+ .data.fp_fov   0x00bf910c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+                0x00bf910c                fp_fov
+ .data.hfps_ahead
+                0x00bf9110        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00bf9110                hfps_ahead
+ .data.hfps_on  0x00bf9114        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/hfps.c.o
+                0x00bf9114                hfps_on
+ .data.custom_kind
+                0x00bf9118        0x8 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bf9118                custom_kind
+ .data.lean_cut
+                0x00bf9120        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00bf9120                lean_cut
+ .data.win_color
+                0x00bf9124        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00bf9124                win_color
+ .data.debug_on
+                0x00bf9128        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00bf9128                debug_on
+ .data.music_vol
+                0x00bf912c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00bf912c                music_vol
+ .data.pv_mode  0x00bf9130        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9130                pv_mode
+ .data.pv_slide
+                0x00bf9134        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9134                pv_slide
+ .data.pv_look  0x00bf9138        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9138                pv_look
+ .data.pv_eye   0x00bf913c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf913c                pv_eye
+ .data.pv_radius
+                0x00bf9140        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9140                pv_radius
+ .data.pv_top   0x00bf9144        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9144                pv_top
+ .data.pv_spacing
+                0x00bf9148        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9148                pv_spacing
+ .data.pv_z     0x00bf914c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf914c                pv_z
+ .data.pv_y     0x00bf9150        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9150                pv_y
+ .data.pv_x     0x00bf9154        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00bf9154                pv_x
+ .data.sell_dy  0x00bf9158        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00bf9158                sell_dy
+ .data.sell_dx  0x00bf915c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00bf915c                sell_dx
+                0x00bf9160                        __blob_file_end = .
+
+.igot.plt       0x00afab18        0x0
+ .igot.plt      0x00afab18        0x0 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+
+.bss            0x00bf9160    0x12374
+                0x00bf9160                        __bss_start = .
+ *(.bss .bss.* COMMON)
+ .bss.ai_came_talk
+                0x00bf9160        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00bf9160                ai_came_talk
+ .bss.ai_npc    0x00bf9164        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/aichat.c.o
+                0x00bf9164                ai_npc
+ .bss.canim_shown
+                0x00bf9168        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00bf9168                canim_shown
+ .bss.canim_page
+                0x00bf916c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00bf916c                canim_page
+ .bss.canim_skipped
+                0x00bf9170        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00bf9170                canim_skipped
+ .bss.canim_count
+                0x00bf9174        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/anim.c.o
+                0x00bf9174                canim_count
+ .bss.dsn_bg_frame
+                0x00bf9178        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00bf9178                dsn_bg_frame
+ .bss.dsn_state
+                0x00bf917c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00bf917c                dsn_state
+ .bss.dsn_last_index
+                0x00bf9180        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00bf9180                dsn_last_index
+ .bss.dsn_calls
+                0x00bf9184        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00bf9184                dsn_calls
+ .bss.dsn_presses
+                0x00bf9188        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/design.c.o
+                0x00bf9188                dsn_presses
+ .bss.edit_paint
+                0x00bf918c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00bf918c                edit_paint
+ .bss.dsn_paints
+                0x00bf9190        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00bf9190                dsn_paints
+ .bss.mod_shop  0x00bf9194        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00bf9194                mod_shop
+ .bss.dpage     0x00bf9198        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/dpages.c.o
+                0x00bf9198                dpage
+ .bss.fp_on     0x00bf919c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/fpcam.c.o
+                0x00bf919c                fp_on
+ .bss.fr_count  0x00bf91a0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91a0                fr_count
+ .bss.fr_map    0x00bf91a4        0x6 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91a4                fr_map
+ .bss.who_map   0x00bf91aa        0x6 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91aa                who_map
+ .bss.who_more  0x00bf91b0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91b0                who_more
+ .bss.who_count
+                0x00bf91b4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91b4                who_count
+ .bss.who_page  0x00bf91b8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91b8                who_page
+ .bss.cv_result
+                0x00bf91bc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91bc                cv_result
+ .bss.cv_pick   0x00bf91c0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91c0                cv_pick
+ .bss.cv_shown  0x00bf91c4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91c4                cv_shown
+ .bss.cv_page   0x00bf91c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91c8                cv_page
+ .bss.fr_slot   0x00bf91cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91cc                fr_slot
+ .bss.fr_page   0x00bf91d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/friend.c.o
+                0x00bf91d0                fr_page
+ .bss.ftr_vram_b
+                0x00bf91d4        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+                0x00bf91d4                ftr_vram_b
+ .bss.ftr_vram_spill_fail
+                0x00bf91d8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+                0x00bf91d8                ftr_vram_spill_fail
+ .bss.ftr_vram_spills
+                0x00bf91dc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/ftrvram.c.o
+                0x00bf91dc                ftr_vram_spills
+ .bss.pick_log  0x00bf91e0       0x84 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bf91e0                pick_log
+ .bss.shadow_full
+                0x00bf9264        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bf9264                shadow_full
+ .bss.json_scratch
+                0x00bf9268     0x3000 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bf9268                json_scratch
+ .bss.custom_bad
+                0x00bfc268        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bfc268                custom_bad
+ .bss.custom_found
+                0x00bfc26c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bfc26c                custom_found
+ .bss.item_models
+                0x00bfc270     0x8000 C:/Projects/acnl-outdoor-furniture/work/blob_obj/items.c.o
+                0x00bfc270                item_models
+ .bss.walk_msg  0x00c04270        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00c04270                walk_msg
+ .bss.walk_msg_vil
+                0x00c04274        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00c04274                walk_msg_vil
+ .bss.flow_block
+                0x00c04278        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00c04278                flow_block
+ .bss.interact_kiss
+                0x00c0427c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00c0427c                interact_kiss
+ .bss.interact_vil
+                0x00c04280        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00c04280                interact_vil
+ .bss.interact_npc
+                0x00c04284        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/kiss.c.o
+                0x00c04284                interact_npc
+ .bss.onoff_actor
+                0x00c04288        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00c04288                onoff_actor
+ .bss.L1GRID    0x00c0428c     0x1400 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00c0428c                L1GRID
+ .bss.L1MAP     0x00c0568c     0x5000 C:/Projects/acnl-outdoor-furniture/work/blob_obj/layer1.c.o
+                0x00c0568c                L1MAP
+ .bss.paint_pending
+                0x00c0a68c        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/looks.c.o
+                0x00c0a68c                paint_pending
+ .bss.cat_found
+                0x00c0a690      0x2e8 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0a690                cat_found
+ .bss.cat_all   0x00c0a978      0x2e8 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0a978                cat_all
+ .bss.cat_bits_ptr
+                0x00c0ac60        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0ac60                cat_bits_ptr
+ .bss.vins_cat_open
+                0x00c0ac64        0x1 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0ac64                vins_cat_open
+ *fill*         0x00c0ac65        0x1 
+ .bss.results   0x00c0ac66      0x7bc C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0ac66                results
+ .bss.kbd_buf   0x00c0b422       0x40 C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0b422                kbd_buf
+ *fill*         0x00c0b462        0x2 
+ .bss.vins      0x00c0b464       0x4c C:/Projects/acnl-outdoor-furniture/work/blob_obj/main.c.o
+                0x00c0b464                vins
+ .bss.pv_actor  0x00c0b4b0       0x18 C:/Projects/acnl-outdoor-furniture/work/blob_obj/potting.c.o
+                0x00c0b4b0                pv_actor
+ .bss.sell_paid
+                0x00c0b4c8        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/sellbox.c.o
+                0x00c0b4c8                sell_paid
+ .bss.cvil_bad  0x00c0b4cc        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00c0b4cc                cvil_bad
+ .bss.cvil_count
+                0x00c0b4d0        0x4 C:/Projects/acnl-outdoor-furniture/work/blob_obj/villagers.c.o
+                0x00c0b4d0                cvil_count
+                0x00c0b4d4                        __bss_end = .
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.ARM.attributes)
+ *(.comment)
+OUTPUT(C:/Projects/acnl-outdoor-furniture/work/blob_obj/blob.elf elf32-littlearm)
+LOAD linker stubs
