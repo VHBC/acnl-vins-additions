@@ -21,3 +21,11 @@ Learned while making the release builder (D:/acnl-recomp/builder/dump.py, ACNLRe
 ## Needs from the console (found 2026-12-12)
 - The game opens the system's shared extra data 0xF000000B (play coins gamecoin.dat, Mii database CFL_DB.dat) at
   start and calls svcBreak if it is not formatted. An empty formatted archive is enough: the game makes both files.
+
+## Photos (JPEG encoder)
+Pictures (the photo booth, screenshots) are saved as JPEG to sdmc DCIM/100NIN03/HNI_nnnn.JPG by the game's own
+encoder: FUN_00470640 writes the JFIF header and tables, then per block a pixel callback (encoder +0x300), the DCT
+FUN_0014d9f4 and the Huffman block coder FUN_0014b4a8 (hand-written assembly; bit writer 0x14b640 with its state at
+encoder +0x34c..: bit count, bit buffer, write pointer, end at +0xc). Output buffer 32 KB: when it fills, the writer
+leaves through the coder's exit 0x14b5f0 (r0 = 0) straight back to 0x470640, which gives up on the picture ("buffer
+full", LAB_00470a40). Photo booth pictures reach that limit.

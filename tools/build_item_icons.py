@@ -9,7 +9,9 @@ A texture ADDED to the archive (darc.pack_add, "icn_vroll") was not found by the
 that nothing uses instead, same name (since 2026-11-16 uncompressed RGBA8, 4 KB where the stock is 1 KB ETC1A4): of the 394 icons only icn_350 is named by no entry of the game's
 name table (0x878990) and nowhere else in the code.
 
-  icn_350  the pattern roller (tools/make_roller_icon.py -> work/roller/icn_vroll.bclim)
+  icn_350    the pattern roller (tools/make_roller_icon.py -> work/roller/icn_vroll.bclim)
+  vins_bush  the leafy bush, an added texture (tools/make_bush_icon.py). The game finds an icon by its file name, so
+             an added one works when it is in both archives; the roller's first try was in one only.
 
 (The first try changed item_icon_tex.arc only and the pocket showed the stock icn_350, a silver axe: the pockets read
 item_icon.arc. Both are done.)
@@ -24,6 +26,8 @@ import darc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARCS = ["item_icon.arc", "item_icon_tex.arc"]
 REPLACE = [("icn_350.bclim", f"{ROOT}/work/roller/icn_vroll.bclim")]
+# added to both archives (no stock icon is left that nothing uses); a name that sorts after all others
+ADD = [("vins_bush.bclim", f"{ROOT}/work/bush/icn_vbush.bclim")]     # tools/make_bush_icon.py
 
 
 def build(arc):
@@ -38,7 +42,9 @@ def build(arc):
         dst = f"{tmp}/timg/{name}"
         shutil.copyfile(src, dst)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    darc.pack(tmp, OUT, SRC_ARC)
+    for name, src in ADD:
+        shutil.copyfile(src, f"{tmp}/timg/{name}")
+    darc.pack_add(tmp, OUT, SRC_ARC, [f"timg/{name}" for name, _ in ADD])
     print(f"wrote {OUT} ({os.path.getsize(OUT)} bytes; stock {os.path.getsize(SRC_ARC)})")
 
 

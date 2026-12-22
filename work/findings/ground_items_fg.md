@@ -211,3 +211,11 @@ tools/build_vins_fg_in.py, mod file Fg/Bcres/Vins/vins_fg_in.bcres.
   `VINS_FG_TEST_IN=1`). Seen drawn indoors by the user 2026-11-17, also next to a watering can.
 - Inferred, not yet seen: the fg object loads the indoor file through the same tick (state 4 -> 5 -> 6 -> 7, §2), so
   the mod's load from the fg's tick (§6) runs indoors too, and the game's release on room changes frees ours.
+
+## Which picture a tree uses (2026-12-19)
+- Each tree is one mesh with one material and one picture (trunk and leaves together).
+- The season files hold the same picture twice, as `treeA` and `treeA2` (128 x 256, 3 sizes). After loading, 0x59a070
+  calls 0x59ceb4 for each and keeps their addresses in a table at 0x94ee94.
+- 0x58faa0 sets item +0x11e from the item record's flag 4: 1 for plain trees, 0 for fruit trees. The draw callback
+  0x590518 writes texture unit 0's address (GPU register 0x085) from the table.
+- The order in the table: 0 = `treeA`, 1 = `treeA2`; so fruit trees are drawn with `treeA` and plain trees with `treeA2`.

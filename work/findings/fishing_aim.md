@@ -39,3 +39,60 @@ Feature: blob/fish.c (hold A with a rod to aim, let go to cast; tap = stock cast
 - A pressed for the A handler = input block player +0x91a bit 6 (`FUN_007626c0`; campground rooms, flag 0x10000000,
   read +0x906 instead). The stick read c_stick (0x68d8ac) runs after the buttons are in the block and before the A
   handler in the same tick, so setting/clearing bits there is seen by the stock.
+
+## The mark's own effect (2026-12-19; boot-tested, look not yet seen in play)
+
+### Particle files
+- The particle object (`*0x957308`): +4 the system, +8 the main file, +0xc the minigame file. The system (made by
+  0x550564) has room for 3 files (config byte + 1): slot pointers at `*(system+8)`, count at system+0xc. The game
+  fills slot 0 (main, 0x207b1c) and slot 1 (minigames, 0x20763c) only; slot 2 is free.
+- `0x54ee94(system, heap, file, slot, mode, 0)` registers a file: mode 1 copies the textures to VRAM (main), 0 uses
+  them where they are (minigames). The file must stay in memory; its textures must sit in linear memory.
+- `0x2073dc`'s last argument picks the file: 3 or 4 = slot 1, 5 and up = slot 2 (group 0), else slot 0.
+
+### File layout (SPBD, version 11)
+- Header 0x1c: magic, version, +8 set count, +0x10 name table, +0x14 texture table, +0x18 its size.
+- Sets, 0x1c each from 0x1c: +0 a group word, +8 name (offset in the name table), +0x10 emitter count, +0x14 offset
+  of a table of {emitter offset, 0}. (The older note's "0x24, +0 name" is the same thing counted from +8.)
+- Simple emitter, 0x1f4 bytes (type 1 = complex, 0x2f4, with a child part from +0x208):
+  | at | what |
+  |---|---|
+  | +0 | type; +8 random seed (0 = random); +0xc name |
+  | +0x14 | texture: u16 width, height; +0x18 u16 format (the GPU's numbers: 3 RGB565, 4 RGBA4444, 5 LA8, 7 L8, 8 A8, 9 LA4, 10 L4, 12 ETC1, 13 ETC1A4), +0x1a smaller copies, +0x1b wrap (low nibble across, high down: 0 mirror, 1 repeat, 2 clamp), +0x1c 0 = smooth; +0x20 size, +0x24 offset in the texture table |
+  | +0x2d | 1 = the particles follow the emitter when it is moved |
+  | +0x34 | where particles appear: 0 the spot, 1 somewhere within the radius at +0x38 |
+  | +0x84 | a particle's life in frames (0x7fffffff = for ever), +0x88 random part |
+  | +0x90 | blending (table 0x97e698; 0 = the usual see-through one) |
+  | +0x98 | depth test type |
+  | +0xa8 | three RGBA colours (floats); +0xd8 colour scale, 255 = full |
+  | +0xf4 | alpha: start, change over the first part, change over the last part; +0x100, +0x104 where the parts end (% of life) |
+  | +0x108 | size x, y: start; +0x110 change over the first part; +0x118 over the last; +0x120, +0x124 part ends (%); +0x128 random part |
+  | +0x12c | how the picture faces (2 = flat on the ground) |
+  | +0x134 | how texture and colour mix (table 0x98189c; 1 = the one the game's RGBA4444 pictures use) |
+  | +0x138 | turn x, y, z (u32, a full circle = 2^32), +0x144 random parts, +0x150 spin a frame, +0x15c random parts |
+  | +0x170, +0x1a0 | the emitter's matrices (+0x18c / +0x1bc = height above the spot) |
+  | +0x1d8 | texture scale x, y |
+  A part end at 100 % divides by zero: keep the last part at least a frame long.
+
+### What the mod does
+`own_fx` (port_fish.cpp), at the first aim: copies the settings of the game's `cg_joro_ato` (set 0xf7, the wet patch
+of the watering can: one flat picture) out of the game's file in memory, changes the fields above, draws two 64 x 64
+RGBA4444 pictures and registers the result in slot 2. Set 0 = target, set 1 = X. Falls back to the game's effects
+if the slot is taken or the game's file is not as expected.
+
+### Why the first version of the own effect was invisible (2026-12-19)
+
+The first version copied its settings from `cg_joro_ato` (set 0xf7, the wet patch of the watering can) and switched
+"follow the emitter" (+0x2d) on. The game accepted the file and drew the picture every frame, but at position
+(0, 0, 0): nothing on screen. What the emitter fields do together:
+
+- +0x2c / +0x2d / +0x2e go in fixed combinations in the game's file: 1/0/0 (stays where it was made), 0/1/0 and
+  1/1/1 (follows its emitter).
+- +0x130 is 1 only in effects that stay where they were made. With +0x130 = 1 and +0x2d = 1 the position handed to
+  the shader is zero, whatever +0x2e says.
+- A base that already follows its emitter works: `cgu_fsh_move` (set 0x1fa, the ripple of a swimming fish; flat on
+  the water, facing 5). The mod now copies that one and sets: one picture a start (+0x74 = 1, +0x78 = 0), height
+  0.8 (+0x18c, +0x1bc), picture scale 1 (+0x1d8, +0x1dc: the base shows a quarter, mirrored).
+
+How it was seen without a picture: the renderer's draw log (GPU watch) set to the effect file's memory range logs
+the vertex shader's values for draws with the mod's pictures: position in c8.xyz, fade in c9.y, size in c9.zw.
