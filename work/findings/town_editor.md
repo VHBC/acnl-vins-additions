@@ -34,6 +34,15 @@ Facts used by the town editor (a separate Windows program). File offsets of gard
   in front of the station (grd_F_S_*) is part of the acre, not of the building: to move one of these places, the
   acre has to change too (swap it with another flat acre and move the building by the same amount).
 
+## Cliffs (vins_cliffs.dat, see cliffs.md)
+- The editor keeps only "raised or not" and the ramps; the cut corners follow from them by the maker's rule. Recomputed
+  from the game's own layouts (5 of them) they come out byte for byte the same.
+- The room an acre's edges need can be counted without making the mesh: triangles exactly (36 rock indices per tile side
+  or diagonal with a wall), vertices as an upper bound (rock at most 88 too many, grass at most 5, against the game's
+  own numbers for 20 acres).
+- Whether ground can be raised depends on the acre: only the plain grass acres (0, 1, 2, 6) have a model that can be
+  replaced, so ponds, rivers, beach and paved yards never can.
+
 ## Not known
 - Whether the game minds a house on water or a cliff when it loads (the editor does not check terrain).
 - What 0x5d is exactly.
